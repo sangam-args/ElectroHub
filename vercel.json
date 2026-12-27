@@ -6,7 +6,7 @@
     },
     "server": {
       "root": "server/",
-      "entrypoint": "index.js"
+      "entrypoint": "server.js"
     }
   },
   "rewrites": [
