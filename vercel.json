@@ -1,1 +1,26 @@
-{"services":{"client":{"root":"client/","framework":"vite"},"server":{"root":"server/"}},"rewrites":[{"source":"/api/(.*)","destination":{"service":"server"}},{"source":"/(.*)","destination":{"service":"client"}}]}
+{
+  "services": {
+    "client": {
+      "root": "client/",
+      "framework": "vite"
+    },
+    "server": {
+      "root": "server/",
+      "entrypoint": "index.js"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": {
+        "service": "server"
+      }
+    },
+    {
+      "source": "/(.*)",
+      "destination": {
+        "service": "client"
+      }
+    }
+  ]
+}
