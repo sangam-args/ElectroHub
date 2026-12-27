@@ -5,8 +5,8 @@
       "framework": "vite"
     },
     "server": {
-      "root": "server/",
-      "entrypoint": "server.js"
+      "root": "server",
+      "entrypoint": "server/server.js"
     }
   },
   "rewrites": [
